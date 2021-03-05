@@ -13,11 +13,15 @@ The Authorization Header consist of 3 parts:
 2. A tenant (program) to request authorization from (ex: TROC, public, etc)
 3. a string-based token, the token is a large hash encrypted.
 
+in the form:
+
+`Authorization: {scheme} {tenant}:{api token}`
+
 For example, a typical token has the current form:
 
 `Authorization: Bearer walmart:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE2MTQ5MDU5NjUsImlhdCI6MTYxNDkwMjM2NSwiaXNzIjoidXJuOk5hdmlnYXRvciIsIm5hbWUiOiJjb252ZXJzaXR5IiwicGFydG5lciI6ImNvbnZlcnNpdHkiLCJpc3N1ZXIiOiJNb2JpbGVpbnNpZ2h0IiwicHJvZ3JhbXMiOlsid2FsbWFydCJdLCJncmFudHMiOnsicHJvZ3JhbXMiOiJ3YWxtYXJ0In0sInRlbmFudCI6IndhbG1hcnQifQ.ueF-WCZIxj-nBDNK9Ln_1dLgT15bS6fVgokGIvLdkrY`
 
-## Use the Token
+## Using Tokens
 
 For grant access to Navigator's Endpoint, you only need to add a valid Authorization header to all calls.
 
