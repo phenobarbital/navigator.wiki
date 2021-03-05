@@ -7,7 +7,8 @@ JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and s
 
 ## Token-based Authentication
 
-For partners, Navigator provides a fixed, not expirable token, Tenant-based, for Authorization.
+For partners, Navigator provides a fixed, non-expirable token, per-Tenant, as a basic Authorization Mechanism.
+
 The Authorization Header consist of 3 parts:
 1. An Authorization Scheme: Bearer
 2. A tenant (program) to request authorization from (ex: TROC, public, etc)
@@ -33,6 +34,6 @@ method: GET
 
 Navigator will register a Session Cookie to allowing the Partner to query all endpoints he needed, the default session time in Navigator is one hour.
 
-When the partner finishes the session, he can logout into the endpoint:
+When the partner finishes the session, he can log out into the endpoint:
 
 `https://[NAVIGATOR URL]/api/v1/logout`
